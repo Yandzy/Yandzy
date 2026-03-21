@@ -5,6 +5,8 @@ Undergraduate Engineering student  with an interest in open-source software, AI 
 ## Skills
 - C
 - Python
+- javascript
+- Html and CSS
 - Git
 - Basic data analysis
 - Learning: Unity, LLM integration, and AI-powered interfaces
